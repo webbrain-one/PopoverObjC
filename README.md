@@ -1,3 +1,5 @@
+
+
 ![](https://github.com/Assuner-Lee/resource/blob/master/popoverobjc.png)
 #### Objc version of Popover (https://github.com/corin8823/Popover)
 
@@ -98,6 +100,8 @@ orignPoint.y += 5; // offset in option has same effect
 ```
 
 ## Requirements
+
+iOS 8.0 and later.
 
 ## Installation
 
